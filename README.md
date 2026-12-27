@@ -2,30 +2,33 @@
 
 ## Project Overview
 
-This project implements the **K-Nearest Neighbors (KNN)** algorithm to perform a classification task using a structured dataset.
+This project implements the **K-Nearest Neighbors (KNN)** algorithm to perform a classification task using machine learning.
 
 KNN is a supervised machine learning algorithm that classifies a new data point based on the majority class among its nearest neighbors.
 
 ## Objectives
 
 - Understand the K-Nearest Neighbors algorithm.
-- Explore and preprocess the dataset.
-- Train a KNN classification model.
-- Evaluate the model's classification performance.
-- Understand how the number of neighbors (K) affects predictions.
+- Explore and analyze the dataset.
+- Perform necessary data preprocessing.
+- Build a KNN classification model.
+- Generate predictions using the trained model.
+- Evaluate the classification model's performance.
 
 ## Dataset
 
-The project uses a structured dataset named `Coded_Data.csv`.
+The project uses the following dataset:
 
-The dataset is used to train and evaluate the KNN classification model.
+- **Dataset:** `Coded_Data.csv`
+
+The dataset is used for training and evaluating the KNN classification model.
 
 ## Methodology
 
 1. Import the required Python libraries.
 2. Load and explore the dataset.
-3. Perform necessary data preprocessing.
-4. Separate features and target variables.
+3. Perform data preprocessing.
+4. Separate input features and target variables.
 5. Split the dataset into training and testing sets.
 6. Train the KNN classification model.
 7. Generate predictions.
@@ -35,9 +38,9 @@ The dataset is used to train and evaluate the KNN classification model.
 
 **K-Nearest Neighbors (KNN)**
 
-KNN classifies a data point by examining the classes of its K nearest neighbors.
+KNN is a supervised learning algorithm used for classification tasks.
 
-The predicted class is determined through majority voting among those neighbors.
+It identifies the K nearest data points to a new observation and predicts its class based on majority voting among those neighbors.
 
 ## Technologies & Libraries
 
@@ -47,35 +50,17 @@ The predicted class is determined through majority voting among those neighbors.
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Jupyter Notebook / Google Colab
+- Jupyter Notebook
+- Google Colab
 
 ## Repository Structure
 
 ```text
 KNN-Classification/
 │
-├── dataset/
-│   └── Coded_Data.csv
-│
+├── Coded_Data.csv
 ├── KNN.ipynb
-│
+├── KNN-Classification.ipynb
 └── README.md
 ```
 
-*Note: Adjust filenames and folder structure according to the actual files uploaded to the repository.*
-
-## Key Learning Outcomes
-
-- Understanding supervised classification.
-- Implementing the KNN algorithm.
-- Performing data preprocessing.
-- Working with Scikit-learn.
-- Evaluating classification models.
-
-## Project Type
-
-Machine Learning | Classification | Supervised Learning
-
----
-
-**Developed as part of the Data Science & Machine Learning coursework.**
