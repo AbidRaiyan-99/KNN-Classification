@@ -64,3 +64,12 @@ KNN-Classification/
 └── README.md
 ```
 
+## Key Learning Outcomes
+
+- Understanding supervised machine learning.
+- Implementing the KNN classification algorithm.
+- Exploring and preprocessing datasets.
+- Working with Scikit-learn.
+- Understanding the role of K in KNN classification.
+- Evaluating machine learning classification models.
+
